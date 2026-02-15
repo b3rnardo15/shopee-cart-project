@@ -1,0 +1,12 @@
+{
+  "name": "shopee-cart-js",
+  "version": "1.0.0",
+  "description": "Sistema de carrinho de compras inspirado na Shopee",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "b3rnardo_15",
+  "license": "ISC"
+}
