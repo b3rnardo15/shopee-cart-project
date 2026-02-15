@@ -40,18 +40,3 @@ O ponto de entrada da aplicação é `src/index.js` e o comportamento atual é u
 ## Scripts úteis
 - `npm start` — executar a simulação definida em `src/index.js`.
 
-## Sugestões para uso e publicação
-- Ajuste `package.json` com campos `name`, `version` e `repository` antes de publicar no GitHub.
-- Para enviar ao GitHub, faça commit das mudanças e execute os comandos de push (veja abaixo).
-
-## Instruções para enviar ao GitHub
-Após revisar e commitar localmente, use os comandos abaixo (substitua `origin` e `main` conforme seu repositório):
-
-```bash
-git add README.md
-git commit -m "docs: atualizar README com formato padronizado"
-git push origin main
-```
-
-## Licença
-Defina uma licença no repositório conforme sua preferência (ex: MIT).
